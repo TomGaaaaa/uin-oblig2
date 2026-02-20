@@ -1,0 +1,98 @@
+/* Bakgrunn og sentering av boks */
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+}
+
+/* Boksen */
+main {
+  background-color: black;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 350px;
+}
+
+/* Tittel */
+h1 {
+  margin-top: 0;
+  text-align: center;
+  color: white;
+}
+
+/* Formen */
+form {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+label {
+  display: grid;
+  gap: 1rem;
+  color: white;
+}
+
+input {
+  padding: 0.5rem;
+  border-radius: 10px;
+  border-style: solid;
+  color: black;
+  background-color: white;
+}
+
+/* Handleliste */
+ul {
+  list-style-type: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Vare tekst */
+li label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+}
+
+/* Legg til vare-knapp */
+form > button {
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+/* Deaktivert knapp */
+form > button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Slett vare-knapp */
+li > button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background: red;
+}
+
+/* Slett kjøpte varer-knapp */
+main > button {
+  width: 100%;
+  padding: 0.5rem;
+  border: none;
+  background: red;
+  cursor: pointer;
+}
